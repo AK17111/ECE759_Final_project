@@ -1,0 +1,155 @@
+wrote 1000 codewords of 2048 bits at Eb/N0=1.75 dB -> data/n2048_1.75dB.bin
+code: n=2048 m=1024 edges=6144 k=1024 rate=0.5000 | iters=20 alpha=0.75 early_stop=1
+ EbN0_dB   frames          BER        FER  avg_iter    time_ms    info_Mbps   coded_Mbps
+GPU kernels time: 139.466751 ms
+GPU kernels time: 9.703392 ms
+GPU kernels time: 9.703328 ms
+    1.75     1000    3.287e-03  1.280e-01     13.81      12.37       82.795      165.590
+code: n=96 m=48 edges=288 k=48 rate=0.5000 | iters=20 alpha=0.75 early_stop=1
+ EbN0_dB   frames          BER        FER  avg_iter    time_ms    info_Mbps   coded_Mbps
+GPU kernels time: 6.076672 ms
+GPU kernels time: 5.087776 ms
+GPU kernels time: 5.083104 ms
+    0.50    20000    1.043e-01  7.433e-01     16.61       7.62      125.911      251.822
+GPU kernels time: 4.342944 ms
+GPU kernels time: 4.330816 ms
+GPU kernels time: 4.335968 ms
+    1.00    20000    7.547e-02  5.929e-01     14.38       6.87      139.653      279.305
+GPU kernels time: 3.516960 ms
+GPU kernels time: 3.508864 ms
+GPU kernels time: 3.514784 ms
+    1.50    20000    4.825e-02  4.163e-01     11.56       6.03      159.241      318.481
+GPU kernels time: 2.696896 ms
+GPU kernels time: 2.693312 ms
+GPU kernels time: 2.705792 ms
+    2.00    20000    2.598e-02  2.459e-01      8.50       5.22      183.802      367.603
+GPU kernels time: 2.041088 ms
+GPU kernels time: 2.026880 ms
+GPU kernels time: 2.031712 ms
+    2.50    20000    1.225e-02  1.260e-01      5.99       4.54      211.546      423.092
+GPU kernels time: 1.594560 ms
+GPU kernels time: 1.588480 ms
+GPU kernels time: 1.587808 ms
+    3.00    20000    4.750e-03  5.110e-02      4.09       4.11      233.409      466.819
+GPU kernels time: 1.331072 ms
+GPU kernels time: 1.329408 ms
+GPU kernels time: 1.330464 ms
+    3.50    20000    1.446e-03  1.610e-02      2.85       3.84      250.118      500.237
+GPU kernels time: 1.185024 ms
+GPU kernels time: 1.184000 ms
+GPU kernels time: 1.183104 ms
+    4.00    20000    2.875e-04  3.500e-03      2.12       3.70      259.806      519.611
+code: n=2048 m=1024 edges=6144 k=1024 rate=0.5000 | iters=20 alpha=0.75 early_stop=1
+ EbN0_dB   frames          BER        FER  avg_iter    time_ms    info_Mbps   coded_Mbps
+GPU kernels time: 28.886017 ms
+GPU kernels time: 27.886593 ms
+GPU kernels time: 27.860992 ms
+    0.50     2000    1.120e-01  1.000e+00     20.00      32.26       63.486      126.973
+GPU kernels time: 26.959871 ms
+GPU kernels time: 26.966017 ms
+GPU kernels time: 26.947201 ms
+    0.75     2000    9.398e-02  9.975e-01     20.00      31.20       65.644      131.287
+GPU kernels time: 26.858496 ms
+GPU kernels time: 26.845184 ms
+GPU kernels time: 26.831743 ms
+    1.00     2000    7.257e-02  9.735e-01     19.92      31.13       65.798      131.597
+GPU kernels time: 26.095615 ms
+GPU kernels time: 26.091904 ms
+GPU kernels time: 26.074112 ms
+    1.25     2000    4.368e-02  8.190e-01     19.35      30.34       67.494      134.988
+GPU kernels time: 23.430143 ms
+GPU kernels time: 23.442432 ms
+GPU kernels time: 23.425024 ms
+    1.50     2000    1.733e-02  4.630e-01     17.38      27.68       73.995      147.991
+GPU kernels time: 18.836161 ms
+GPU kernels time: 18.831232 ms
+GPU kernels time: 18.816000 ms
+    1.75     2000    3.596e-03  1.395e-01     13.95      23.07       88.774      177.547
+GPU kernels time: 14.769152 ms
+GPU kernels time: 14.772224 ms
+GPU kernels time: 14.757888 ms
+    2.00     2000    2.402e-04  1.400e-02     10.80      18.98      107.903      215.807
+GPU kernels time: 12.130304 ms
+GPU kernels time: 12.124160 ms
+GPU kernels time: 12.122112 ms
+    2.25     2000    8.789e-06  5.000e-04      8.66      16.35      125.242      250.485
+GPU kernels time: 10.356736 ms
+GPU kernels time: 10.362880 ms
+GPU kernels time: 10.348800 ms
+    2.50     2000    0.000e+00  0.000e+00      7.22      14.53      140.968      281.935
+code: n=4096 m=2048 edges=12288 k=2048 rate=0.5000 | iters=20 alpha=0.75 early_stop=1
+ EbN0_dB   frames          BER        FER  avg_iter    time_ms    info_Mbps   coded_Mbps
+GPU kernels time: 29.618977 ms
+GPU kernels time: 28.742496 ms
+GPU kernels time: 28.706816 ms
+    0.50     1000    1.115e-01  1.000e+00     20.00      33.06       61.955      123.910
+GPU kernels time: 28.725248 ms
+GPU kernels time: 28.739584 ms
+GPU kernels time: 28.695232 ms
+    0.75     1000    9.442e-02  1.000e+00     20.00      33.05       61.968      123.937
+GPU kernels time: 28.727297 ms
+GPU kernels time: 28.727297 ms
+GPU kernels time: 28.682943 ms
+    1.00     1000    7.262e-02  1.000e+00     20.00      33.02       62.028      124.057
+GPU kernels time: 28.529663 ms
+GPU kernels time: 28.553217 ms
+GPU kernels time: 28.510464 ms
+    1.25     1000    4.378e-02  9.240e-01     19.86      32.79       62.450      124.899
+GPU kernels time: 26.388479 ms
+GPU kernels time: 26.384384 ms
+GPU kernels time: 26.361664 ms
+    1.50     1000    1.253e-02  4.960e-01     18.29      30.67       66.783      133.566
+GPU kernels time: 20.935520 ms
+GPU kernels time: 20.927263 ms
+GPU kernels time: 20.921345 ms
+    1.75     1000    1.058e-03  8.100e-02     14.45      25.19       81.296      162.592
+GPU kernels time: 16.459808 ms
+GPU kernels time: 16.453600 ms
+GPU kernels time: 16.427967 ms
+    2.00     1000    3.613e-05  5.000e-03     11.18      20.73       98.803      197.605
+GPU kernels time: 13.650880 ms
+GPU kernels time: 13.631488 ms
+GPU kernels time: 13.644800 ms
+    2.25     1000    0.000e+00  0.000e+00      9.08      17.86      114.683      229.366
+GPU kernels time: 11.785408 ms
+GPU kernels time: 11.796416 ms
+GPU kernels time: 11.778720 ms
+    2.50     1000    0.000e+00  0.000e+00      7.72      16.00      127.979      255.959
+code: n=8192 m=4096 edges=24576 k=4096 rate=0.5000 | iters=20 alpha=0.75 early_stop=1
+ EbN0_dB   frames          BER        FER  avg_iter    time_ms    info_Mbps   coded_Mbps
+GPU kernels time: 30.810112 ms
+GPU kernels time: 29.789185 ms
+GPU kernels time: 29.801472 ms
+    0.50      500    1.119e-01  1.000e+00     20.00      34.09       60.084      120.168
+GPU kernels time: 29.857792 ms
+GPU kernels time: 29.811712 ms
+GPU kernels time: 29.835264 ms
+    0.75      500    9.583e-02  1.000e+00     20.00      34.12       60.030      120.059
+GPU kernels time: 29.860865 ms
+GPU kernels time: 29.816832 ms
+GPU kernels time: 29.810495 ms
+    1.00      500    7.477e-02  1.000e+00     20.00      34.09       60.069      120.138
+GPU kernels time: 29.806593 ms
+GPU kernels time: 29.744831 ms
+GPU kernels time: 29.790209 ms
+    1.25      500    4.504e-02  9.820e-01     19.97      34.04       60.160      120.320
+GPU kernels time: 28.274689 ms
+GPU kernels time: 28.225536 ms
+GPU kernels time: 28.219393 ms
+    1.50      500    8.437e-03  5.280e-01     18.90      32.47       63.076      126.151
+GPU kernels time: 22.438911 ms
+GPU kernels time: 22.419201 ms
+GPU kernels time: 22.428673 ms
+    1.75      500    2.266e-04  3.600e-02     14.93      26.68       76.753      153.506
+GPU kernels time: 17.642496 ms
+GPU kernels time: 17.625055 ms
+GPU kernels time: 17.622017 ms
+    2.00      500    0.000e+00  0.000e+00     11.52      21.84       93.774      187.548
+GPU kernels time: 14.766080 ms
+GPU kernels time: 14.729216 ms
+GPU kernels time: 14.743552 ms
+    2.25      500    0.000e+00  0.000e+00      9.47      18.94      108.118      216.236
+GPU kernels time: 12.742656 ms
+GPU kernels time: 12.709888 ms
+GPU kernels time: 12.740608 ms
+    2.50      500    0.000e+00  0.000e+00      8.06      16.95      120.802      241.604
