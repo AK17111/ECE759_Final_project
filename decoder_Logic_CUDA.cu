@@ -3,7 +3,7 @@
    The main idea is, one thread does one pass of that loop so all codewords are decoded at the same time.
    The CPU will launch the kernels one after another and the GPU will finish each kernel before starting the next.
    hence we don't need  __syncthreads() in this module.
-   In this module, we are using global memory. We plan on designing a version with the concepts of shared memory in next step.
+   //one future scope will be trying this using shared memory
 
     Resuing these array names as in the serial version decoder.cpp 
     llr      : channel score of every bit (negative = 1, positive = 0) 
