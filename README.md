@@ -5,7 +5,7 @@
 
 LDPC decoder recovers corrupted data by iteratively passing probability messages between bit nodes and parity-check nodes on a sparse graph until every parity constraint is satisfied.
 
-Through this project, we are trying to create faster LDPC software decoders that can be used where more flexibility in decoding different types of signs is needed, or where LDPC software decoders are preferred. 
+Through this project, we are trying to create faster LDPC software decoders that can be used where more flexibility in decoding different types of signals is needed, or where LDPC software decoders are preferred. 
 
 A single GPU can decode many users' codewords at the same time, which is exactly the codeword-level parallelism proposed. We are also exploring parallelism within a codeword.
 
